@@ -19,6 +19,72 @@ main{max-width:1000px;margin:auto;padding:20px}.section{padding:75px 0;scroll-ma
 .future{line-height:2.2;white-space:pre-line}.surprise{text-align:center}.surprise p{line-height:2}.hidden{display:none}
 footer{text-align:center;padding:45px 15px;color:#8dcba7;border-top:1px solid #4ed18a33}
 @media(max-width:620px){.stars{grid-template-columns:repeat(2,1fr)}.letters{grid-template-columns:1fr}.map{grid-template-columns:1fr 1fr}.panel{padding:18px}}
+/* Mobile layout fix */
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+header {
+  width: 100%;
+  min-width: 0;
+}
+
+header:before {
+  left: 50%;
+  top: 50%;
+  margin-left: -220px;
+  margin-top: -220px;
+}
+
+header:after {
+  left: 50%;
+  top: 50%;
+  margin-left: -290px;
+  margin-top: -290px;
+}
+
+.hero-title {
+  font-size: clamp(34px, 10vw, 112px);
+  max-width: 100%;
+}
+
+.hero-sub {
+  max-width: 100%;
+  padding: 0 12px;
+}
+
+.hero-note {
+  max-width: calc(100vw - 40px);
+}
+
+main {
+  width: 100%;
+  max-width: 1000px;
+  min-width: 0;
+}
+
+@media (max-width: 620px) {
+  nav {
+    width: 100%;
+    padding: 10px 5px;
+    gap: 3px;
+  }
+
+  nav a {
+    padding: 7px 9px;
+    font-size: 12px;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .panel {
+    width: 100%;
+  }
+}
 </style>
 </head>
 <body>
