@@ -137,6 +137,20 @@ main {
 </header>
 <nav><a href="#map">نقشه جادو</a><a href="#stars">آسمان پیام‌ها</a><a href="#letters">نامه‌ها</a><a href="#future">دروازه آینده</a><a href="#surprise">سورپرایز</a></nav>
 <main>
+  <div class="panel" style="text-align:center;margin:20px auto">
+  <p>موسیقی جادویی دنیای AVEN 🎵</p>
+  <audio id="bgMusic" src="fairy.mp3" loop></audio>
+  <button class="action" onclick="toggleMusic()" id="musicBtn">
+    ▶ پخش موسیقی
+  </button>
+</div>
+<div class="panel" style="text-align:center;margin:20px auto">
+  <p>موسیقی جادویی دنیای AVEN 🎵</p>
+  <audio id="bgMusic" src="fairy.mp3" loop></audio>
+  <button class="action" onclick="toggleMusic()" id="musicBtn">
+    ▶ پخش موسیقی
+  </button>
+</div>
 <section class="section" id="map"><h2>نقشه دنیای Aventurine</h2><p class="lead">هر نقطه از این نقشه، دری به یک گوشه از این هدیه است.</p><div class="map">
 <button onclick="go('stars')"><span>✦</span>آسمان آرزوها</button><button onclick="go('letters')"><span>✉</span>نامه‌های دوستان</button><button onclick="go('future')"><span>♧</span>دروازه آینده</button><button onclick="go('surprise')"><span>❖</span>راز آخر</button>
 </div></section>
@@ -193,5 +207,29 @@ const msgs=[
 ];
 function showMsg(i){document.getElementById('message').textContent=msgs[i]}
 function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+function toggleMusic() {
+  const music = document.getElementById('bgMusic');
+  const btn = document.getElementById('musicBtn');
+
+  if (music.paused) {
+    music.play();
+    btn.textContent = 'Ⅱ توقف موسیقی';
+  } else {
+    music.pause();
+    btn.textContent = '▶ پخش موسیقی';
+  }
+}
+function toggleMusic() {
+  const music = document.getElementById('bgMusic');
+  const btn = document.getElementById('musicBtn');
+
+  if (music.paused) {
+    music.play();
+    btn.textContent = 'Ⅱ توقف موسیقی';
+  } else {
+    music.pause();
+    btn.textContent = '▶ پخش موسیقی';
+  }
+}
 </script>
 </body></html>
