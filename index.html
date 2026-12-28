@@ -85,6 +85,47 @@ main {
     width: 100%;
   }
 }
+/* Fix mobile text overflow */
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+main {
+  width: 100%;
+  max-width: 100%;
+  padding: 14px;
+}
+
+.letters {
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.letter {
+  width: 100%;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
+}
+
+.letter p {
+  overflow-wrap: anywhere;
+  word-break: normal;
+  line-height: 2;
+}
+
+@media (max-width: 620px) {
+  .section {
+    width: 100%;
+  }
+}
 </style>
 </head>
 <body>
